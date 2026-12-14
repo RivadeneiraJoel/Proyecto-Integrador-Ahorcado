@@ -1,7 +1,7 @@
 # PROYECTO INTEGRADOR: JUEGO DEL AHORCADO
 
 ## Nombre del proyecto
-Juego del Ahorcado en Python.
+Juego del Ahorcado 
 
 ## Integrantes
 Yandry Joel Rivadeneira Portilla.
